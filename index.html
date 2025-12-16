@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Y2K Mood Diary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>💿 my mood diary</h1>
+    <p id="quote"></p>
+
+    <select id="mood">
+      <option value="sad">sad 💔</option>
+      <option value="dreamy">dreamy ☁️</option>
+      <option value="obsessed">obsessed 💖</option>
+      <option value="delulu">delulu ✨</option>
+    </select>
+
+    <textarea id="entry" placeholder="type ur feelings here..."></textarea>
+    <button onclick="addEntry()">save entry</button>
+
+    <div id="entries"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
